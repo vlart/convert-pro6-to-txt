@@ -26,3 +26,5 @@ python3.13 -c "import tkinter; print(tkinter.TkVersion)"
 In the app, choose the source folder containing `.pro6` files and the output folder for `.txt` files. Existing output files require confirmation before replacement.
 
 The converter uses only Python's standard library.
+
+<img width="761" height="602" alt="image" src="https://github.com/user-attachments/assets/c4e82727-2d75-44e7-a7b4-4c58d0d75a48" />
